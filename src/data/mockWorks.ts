@@ -10,7 +10,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '싱숑',
     illustrator: '슬리피-C (REDICE)',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20240923_73%2Fpocket_1727093041081qbTh5_JPEG%2Fcover4.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20240923_73/pocket_1727093041081qbTh5_JPEG/cover4.jpg',
     genres: ['현대판타지', '아포칼립스'],
     protagonist: {
       name: '김독자',
@@ -101,7 +101,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '비가',
     illustrator: 'LICO (스튜디오 리코)',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20260526_138%2Fpocket_1779771698447wx7hj_JPEG%2F%25C3%25B5%25B8%25B6%25C7%25A5%25C1%25F6%2528850x1250%2529.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20260526_138/pocket_1779771698447wx7hj_JPEG/%C3%B5%B8%B6%C7%A5%C1%F6%28850x1250%29.jpg',
     genres: ['무협', '정통판타지'],
     protagonist: {
       name: '청명 (매화검존)',
@@ -146,7 +146,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '유진성',
     illustrator: 'JP / 이현석',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20200219_262%2Fpocket_1582097130172qDJDQ_JPEG%2Fimage.JPEG',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20200219_262/pocket_1582097130172qDJDQ_JPEG/image.JPEG',
     genres: ['무협'],
     protagonist: {
       name: '이자하 (광마)',
@@ -237,7 +237,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '김로아',
     illustrator: 'MON, 안트스튜디오',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20231128_237%2Fpocket_1701159958324d38pz_JPEG%2F%25C0%25CC%25B9%25F8%25BB%25FD%25C0%25BA%25B0%25A1%25C1%25D6%25B0%25A1%25B5%25C7%25B0%25DA%25BD%25C0%25B4%25CF%25B4%25D9_1%25C2%25F7%2528720x972%2529.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20231128_237/pocket_1701159958324d38pz_JPEG/%C0%CC%B9%F8%BB%FD%C0%BA%B0%A1%C1%D6%B0%A1%B5%C7%B0%DA%BD%C0%B4%CF%B4%D9_1%C2%F7%28720x972%29.jpg',
     genres: ['로맨스판타지'],
     protagonist: {
       name: '피렌티아 롬바르디',
@@ -282,7 +282,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '냥이와향신료',
     illustrator: 'SIRU',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20210917_126%2Fpocket_1631854708072zT0eR_JPEG%2F___.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20210917_126/pocket_1631854708072zT0eR_JPEG/___.jpg',
     genres: ['로맨스판타지'],
     protagonist: {
       name: '루드베키아 드 보르헤',
@@ -371,7 +371,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '추공',
     illustrator: '장성락 (REDICE STUDIO)',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20180126_255%2Fpocket_1516949641677dDzvY_JPEG%2Fimage.JPEG',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20180126_255/pocket_1516949641677dDzvY_JPEG/image.JPEG',
     genres: ['현대판타지'],
     protagonist: {
       name: '성진우',
@@ -416,7 +416,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '권겨을',
     illustrator: '수월',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20200414_278%2Fpocket_1586837579683L65DB_JPEG%2F--_%2528720x1098%2529.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20200414_278/pocket_1586837579683L65DB_JPEG/--_%28720x1098%29.jpg',
     genres: ['로맨스판타지'],
     protagonist: {
       name: '페넬로페 에카르트',
@@ -504,7 +504,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Genius Hitter Hides Fastball',
     type: 'novel',
     author: '사이다장인',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20210524_14%2Fpocket_1621847611246osPIw_JPEG%2F_____.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20210524_14/pocket_1621847611246osPIw_JPEG/_____.jpg',
     genres: ['현대판타지'],
     protagonist: {
       name: '강태우',
@@ -635,7 +635,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '백덕수',
     illustrator: '소흔',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fimg.ridicdn.net%2Fcover%2F2057280252%2Fxxlarge',
+    coverImage: 'https://img.ridicdn.net/cover/2057280252/xxlarge',
     genres: ['현대판타지'],
     protagonist: {
       name: '박문대',
@@ -680,7 +680,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '산경',
     illustrator: '김병관',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20221109_228%2Fpocket_16679848971274BDwU_JPEG%2F%25C0%25E7%25B9%25FA%25C1%25FD_%25B8%25B7%25B3%25BB%25BE%25C6%25B5%25E9.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20221109_228/pocket_16679848971274BDwU_JPEG/%C0%E7%B9%FA%C1%FD_%B8%B7%B3%BB%BE%C6%B5%E9.jpg',
     genres: ['현대판타지'],
     protagonist: {
       name: '진도준',
@@ -726,7 +726,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '유려한',
     illustrator: 'PAN4',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20250801_2%2Fpocket_1754015058564IHneI_JPEG%2F321882_1.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20250801_2/pocket_1754015058564IHneI_JPEG/321882_1.jpg',
     genres: ['정통판타지'],
     protagonist: {
       name: '케일 헤니투스',
@@ -772,7 +772,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '근서',
     illustrator: '비완',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20220607_2%2Fpocket_1654590840362zXuI5_JPEG%2FSgrade.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20220607_2/pocket_1654590840362zXuI5_JPEG/Sgrade.jpg',
     genres: ['현대판타지'],
     protagonist: {
       name: '한유진',
@@ -818,7 +818,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '문백경',
     illustrator: '이현민',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20261127_185%2Fpocket_1795754806141cjfQ1_JPEG%2F%25BF%25AA%25B4%25EB%25B1%25DE_%25BF%25B5%25C1%25F6_%25BC%25B3%25B0%25E8%25BB%25E7_%25BD%25C3%25C1%25F02_%25BF%25CF%25BC%25BA%25BA%25BB.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20261127_185/pocket_1795754806141cjfQ1_JPEG/%BF%AA%B4%EB%B1%DE_%BF%B5%C1%F6_%BC%B3%B0%E8%BB%E7_%BD%C3%C1%F02_%BF%CF%BC%BA%BA%BB.jpg',
     genres: ['정통판타지'],
     protagonist: {
       name: '로이드 프론테라',
@@ -864,7 +864,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '한중월야',
     illustrator: '금강불괴',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20200904_211%2Fpocket_1599197011759KU3cY_JPEG%2F288591.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20200904_211/pocket_1599197011759KU3cY_JPEG/288591.jpg',
     genres: ['무협', 'SF/사이버펑크'],
     protagonist: {
       name: '천여운',
@@ -910,7 +910,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '인영',
     illustrator: '이현석',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20240523_23%2Fpocket_1716442821572gXx9s_JPEG%2Fcover.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20240523_23/pocket_1716442821572gXx9s_JPEG/cover.jpg',
     genres: ['무협'],
     protagonist: {
       name: '설휘',
@@ -955,7 +955,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '우각',
     illustrator: '해민',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20260311_262%2Fpocket_1773212568342u1TbA_JPEG%2F681522_1.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20260311_262/pocket_1773212568342u1TbA_JPEG/681522_1.jpg',
     genres: ['무협'],
     protagonist: {
       name: '진무원',
@@ -1000,7 +1000,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '노경찬',
     illustrator: '이현석',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fimage.aladin.co.kr%2Fproduct%2F24894%2F88%2Fcover500%2Fe312537428_1.jpg',
+    coverImage: 'https://image.aladin.co.kr/product/24894/88/cover500/e312537428_1.jpg',
     genres: ['무협'],
     protagonist: {
       name: '노가장',
@@ -1044,7 +1044,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '소유현',
     illustrator: '최고',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20180307_116%2Fpocket_1520406808892c1zdt_JPEG%2F0000.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20180307_116/pocket_1520406808892c1zdt_JPEG/0000.jpg',
     genres: ['무협'],
     protagonist: {
       name: '금준',
@@ -1089,7 +1089,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '유인',
     illustrator: 'mini',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20160426_226%2Fpocket_14616428336026tNU0_JPEG%2F_.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20160426_226/pocket_14616428336026tNU0_JPEG/_.jpg',
     genres: ['로맨스판타지'],
     protagonist: {
       name: '엘리제 드 클로랜스',
@@ -1134,7 +1134,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '플루토스',
     illustrator: '스푼',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20190116_9%2Fpocket_1547604115432BznM9_JPEG%2Fcover.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20190116_9/pocket_1547604115432BznM9_JPEG/cover.jpg',
     genres: ['로맨스판타지'],
     protagonist: {
       name: '아타나시아',
@@ -1179,7 +1179,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '알파타르트',
     illustrator: '숨풀',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20261128_177%2Fpocket_1795839065682XaLyg_JPEG%2F690x1000_A.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20261128_177/pocket_1795839065682XaLyg_JPEG/690x1000_A.jpg',
     genres: ['로맨스판타지', '로맨스'],
     protagonist: {
       name: '나비에 엘리 트로비',
@@ -1224,7 +1224,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: 'KEN',
     illustrator: '안트스튜디오',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20240103_46%2Fpocket_1704264277861P3WgU_JPEG%2F352077.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20240103_46/pocket_1704264277861P3WgU_JPEG/352077.jpg',
     genres: ['로맨스판타지', '로맨스'],
     protagonist: {
       name: '비앙카 드 아르노',
@@ -1269,7 +1269,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '성소작',
     illustrator: 'LICO',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20220729_164%2Fpocket_1659099029224yAUmL_JPEG%2F%25B3%25BB%25B3%25B2%25B0%25E1%25BF%25DC%25C0%25FC%25C7%25A5%25C1%25F6%2528650x855%2529.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20220729_164/pocket_1659099029224yAUmL_JPEG/%B3%BB%B3%B2%B0%E1%BF%DC%C0%FC%C7%A5%C1%F6%28650x855%29.jpg',
     genres: ['로맨스'],
     protagonist: {
       name: '강지원',
@@ -1314,7 +1314,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '해화',
     illustrator: '나락',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fimage.aladin.co.kr%2Fproduct%2F27426%2F50%2Fcover500%2Fk432733273_1.jpg',
+    coverImage: 'https://image.aladin.co.kr/product/27426/50/cover500/k432733273_1.jpg',
     genres: ['로맨스'],
     protagonist: {
       name: '신하리',
@@ -1358,7 +1358,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '저수리',
     illustrator: '엔지',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20231024_274%2Fpocket_16981291419819Tykl_JPEG%2Fcover.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20231024_274/pocket_16981291419819Tykl_JPEG/cover.jpg',
     genres: ['로맨스', '학원/아카데미'],
     protagonist: {
       name: '추상우',
@@ -1402,7 +1402,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: 'Q10',
     illustrator: '주노',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20230120_142%2Fpocket_1674195566222cvpvj_JPEG%2F437313.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20230120_142/pocket_1674195566222cvpvj_JPEG/437313.jpg',
     genres: ['정통판타지'],
     protagonist: {
       name: '블라드',
@@ -1447,7 +1447,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '헤르모드',
     illustrator: '와삭바삭',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20180713_183%2Fpocket_15314633262903JOAQ_JPEG%2F000.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20180713_183/pocket_15314633262903JOAQ_JPEG/000.jpg',
     genres: ['정통판타지', '아포칼립스'],
     protagonist: {
       name: '한 이스라트 (로키)',
@@ -1492,7 +1492,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '신노아',
     illustrator: '네이다',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20210514_124%2Fpocket_1620955369170HLpWX_JPEG%2F352605_1.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20210514_124/pocket_1620955369170HLpWX_JPEG/352605_1.jpg',
     genres: ['현대판타지', '아포칼립스'],
     protagonist: {
       name: '김공자',
@@ -1538,7 +1538,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '간짜장',
     illustrator: '선철',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20171228_110%2Fpocket_15144310413990Lq9J_JPEG%2Ftuto.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20171228_110/pocket_15144310413990Lq9J_JPEG/tuto.jpg',
     genres: ['아포칼립스', '현대판타지'],
     protagonist: {
       name: '이호재',
@@ -1584,7 +1584,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '싱숑',
     illustrator: '언데드 감자',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20220809_288%2Fpocket_16600334186455pWdP_JPEG%2F459368.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20220809_288/pocket_16600334186455pWdP_JPEG/459368.jpg',
     genres: ['아포칼립스', '정통판타지'],
     protagonist: {
       name: '재환',
@@ -1630,7 +1630,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '사열',
     illustrator: '와그작',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20211027_249%2Fpocket_1635313459604YrTkv_JPEG%2F%25BE%25C6%25C4%25AB%25B5%25A5%25B9%25CC%25BF%25A1-%25C0%25A7%25C0%25E5%25C3%25EB%25BE%25F7%25B4%25E7%25C7%25DF%25B4%25D9.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20211027_249/pocket_1635313459604YrTkv_JPEG/%BE%C6%C4%AB%B5%A5%B9%CC%BF%A1-%C0%A7%C0%E5%C3%EB%BE%F7%B4%E7%C7%DF%B4%D9.jpg',
     genres: ['정통판타지', '학원/아카데미'],
     protagonist: {
       name: '루드거 첼리시',
@@ -1676,7 +1676,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '지갑송',
     illustrator: '캐롯스튜디오',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20180801_167%2Fpocket_153308506982557QQa_JPEG%2F__.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20180801_167/pocket_153308506982557QQa_JPEG/__.jpg',
     genres: ['학원/아카데미', '현대판타지'],
     protagonist: {
       name: '김하진',
@@ -1764,7 +1764,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Quitting the Hero Party',
     type: 'novel',
     author: '유리검',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fimg.ridicdn.net%2Fcover%2F6038021981%2Fxxlarge',
+    coverImage: 'https://img.ridicdn.net/cover/6038021981/xxlarge',
     genres: ['정통판타지', '학원/아카데미'],
     protagonist: {
       name: '이안',
@@ -1850,7 +1850,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'The Strongest Manager',
     type: 'novel',
     author: '김형준',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20191122_264%2Fpocket_1574403805163UQfBR_JPEG%2F260094.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20191122_264/pocket_1574403805163UQfBR_JPEG/260094.jpg',
     genres: ['현대판타지'],
     protagonist: {
       name: '강진수',
@@ -1895,7 +1895,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '재겸',
     illustrator: '민작',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20240429_78%2Fpocket_1714367849112ljFuY_JPEG%2F%25C5%25B8%25C0%25CC%25C6%25F7%25C0%25FC%25B9%25CC%25B1%25E6%25BF%25AC%25C0%25E7%25BA%25BB.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20240429_78/pocket_1714367849112ljFuY_JPEG/%C5%B8%C0%CC%C6%F7%C0%FC%B9%CC%B1%E6%BF%AC%C0%E7%BA%BB.jpg',
     genres: ['로맨스판타지'],
     protagonist: {
       name: '라인하르트',
@@ -1940,7 +1940,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'webtoon',
     author: '김칸비',
     illustrator: '황영찬',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20171207_7%2Fpocket_1512610789351XQovE_JPEG%2F__690x1000.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20171207_7/pocket_1512610789351XQovE_JPEG/__690x1000.jpg',
     genres: ['스릴러/미스터리', '아포칼립스'],
     protagonist: {
       name: '차현수',
@@ -1983,7 +1983,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Hell Is Other People',
     type: 'webtoon',
     author: '김용키',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20180503_156%2Fpocket_1525339081446uYKJT_JPEG%2F_.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20180503_156/pocket_1525339081446uYKJT_JPEG/_.jpg',
     genres: ['스릴러/미스터리'],
     protagonist: {
       name: '윤종우',
@@ -2026,7 +2026,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Nano List',
     type: 'webtoon',
     author: '민송아',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20170217_62%2Fpocket_1487311855279TwVyu_JPEG%2Fbooks.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20170217_62/pocket_1487311855279TwVyu_JPEG/books.jpg',
     genres: ['SF/사이버펑크', '스릴러/미스터리'],
     protagonist: {
       name: '안도진',
@@ -2070,7 +2070,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '류송',
     illustrator: '이선백',
-    coverImage: '/api/cover-proxy?url=https%3A%2F%2Fcomicthumb-phinf.pstatic.net%2F20210702_88%2Fpocket_1625209485691O8ucw_JPEG%2F8___2__.jpg',
+    coverImage: 'https://comicthumb-phinf.pstatic.net/20210702_88/pocket_1625209485691O8ucw_JPEG/8___2__.jpg',
     genres: ['정통판타지'],
     protagonist: {
       name: '이안 페이지',
