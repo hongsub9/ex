@@ -1,5 +1,7 @@
 import { StoryContent } from '../types/content';
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const INITIAL_WORKS: StoryContent[] = [
   {
     id: 'work-1',
@@ -54,7 +56,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'webtoon',
     author: '엘리샤',
     illustrator: '로제',
-    coverImage: '/src/assets/images/webtoon_romance_cover_1794211160930.jpg',
+    coverImage: `${BASE_URL}src/assets/images/webtoon_romance_cover_1794211160930.jpg`,
     genres: ['로맨스판타지', '로맨스'],
     protagonist: {
       name: '세레나 폰 아르젠',
@@ -190,7 +192,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     type: 'cross',
     author: '태선',
     illustrator: '스튜디오 인하',
-    coverImage: '/src/assets/images/cover_murim_doctor_1794815233588.jpg',
+    coverImage: `${BASE_URL}src/assets/images/cover_murim_doctor_1794815233588.jpg`,
     genres: ['무협', '정통판타지'],
     protagonist: {
       name: '진천희',
@@ -324,7 +326,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Even in Urban Legends, I Still Have to Commute',
     type: 'novel',
     author: '김갈비',
-    coverImage: '/src/assets/images/cover_urban_horror_1794815234414.jpg',
+    coverImage: `${BASE_URL}src/assets/images/cover_urban_horror_1794815234414.jpg`,
     genres: ['현대판타지', '스릴러/미스터리'],
     protagonist: {
       name: '이도현',
@@ -458,7 +460,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Terminally Ill Genius Assassin',
     type: 'novel',
     author: '글진',
-    coverImage: '/src/assets/images/cover_academy_assassin_1794815236781.jpg',
+    coverImage: `${BASE_URL}src/assets/images/cover_academy_assassin_1794815236781.jpg`,
     genres: ['정통판타지', '학원/아카데미'],
     protagonist: {
       name: '시안',
@@ -546,7 +548,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Genius Mastermind of the Academy',
     type: 'novel',
     author: '노벨러',
-    coverImage: '/src/assets/images/cover_academy_mastermind_1794815236962.jpg',
+    coverImage: `${BASE_URL}src/assets/images/cover_academy_mastermind_1794815236962.jpg`,
     genres: ['정통판타지', '학원/아카데미'],
     protagonist: {
       name: '유진 크로웰',
@@ -589,7 +591,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Level 1 Regressor in a Ruined Game',
     type: 'novel',
     author: '다크로즈',
-    coverImage: '/src/assets/images/cover_game_regressor_1794815236378.jpg',
+    coverImage: `${BASE_URL}src/assets/images/cover_game_regressor_1794815236378.jpg`,
     genres: ['정통판타지', '아포칼립스'],
     protagonist: {
       name: '한시우',
@@ -1719,7 +1721,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Reincarnated into the Academy',
     type: 'novel',
     author: '아카데미 장인',
-    coverImage: '/src/assets/images/cover_academy_mastermind_1794815236962.jpg',
+    coverImage: `${BASE_URL}src/assets/images/cover_academy_mastermind_1794815236962.jpg`,
     genres: ['학원/아카데미', '정통판타지'],
     protagonist: {
       name: '강준',
@@ -1805,7 +1807,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Cyberpunk Mercenary Dreams of Romance',
     type: 'novel',
     author: '네온블레이드',
-    coverImage: '/src/assets/images/cover_cyberpunk_sf_1796024104293.jpg',
+    coverImage: `${BASE_URL}src/assets/images/cover_cyberpunk_sf_1796024104293.jpg`,
     genres: ['SF/사이버펑크', '스릴러/미스터리'],
     protagonist: {
       name: '카이',
@@ -2112,7 +2114,7 @@ export const INITIAL_WORKS: StoryContent[] = [
     originalTitle: 'Regression of the Genius Necromancer',
     type: 'novel',
     author: '다크스펠',
-    coverImage: '/src/assets/images/cover_archmage_magic_1796024121750.jpg',
+    coverImage: `${BASE_URL}src/assets/images/cover_archmage_magic_1796024121750.jpg`,
     genres: ['정통판타지', '학원/아카데미'],
     protagonist: {
       name: '레온',

@@ -65,7 +65,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       {/* Background Image with Measured Contrast Scrim */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/src/assets/images/hero_curation_banner_1794211160385.jpg"
+          src={`${import.meta.env.BASE_URL}src/assets/images/hero_curation_banner_1794211160385.jpg`}
           alt="도서관 서사 아카이브"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover object-center opacity-35 filter brightness-75 contrast-110"

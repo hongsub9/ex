@@ -384,22 +384,23 @@ export const AddWorkModal: React.FC<AddWorkModalProps> = ({
     }
 
     const defaultCoverByGenre = (() => {
+      const base = import.meta.env.BASE_URL;
       if (selectedGenres.includes('로맨스판타지') || selectedGenres.includes('로맨스')) {
-        return '/src/assets/images/cover_matriarch_rofan_1794815233309.jpg';
+        return `${base}src/assets/images/cover_matriarch_rofan_1794815233309.jpg`;
       }
       if (selectedGenres.includes('무협')) {
-        return '/src/assets/images/cover_mount_hua_1794815231374.jpg';
+        return `${base}src/assets/images/cover_mount_hua_1794815231374.jpg`;
       }
       if (selectedGenres.includes('스릴러/미스터리')) {
-        return '/src/assets/images/cover_urban_horror_1794815234414.jpg';
+        return `${base}src/assets/images/cover_urban_horror_1794815234414.jpg`;
       }
       if (selectedGenres.includes('학원/아카데미')) {
-        return '/src/assets/images/cover_academy_mastermind_1794815236962.jpg';
+        return `${base}src/assets/images/cover_academy_mastermind_1794815236962.jpg`;
       }
       if (selectedGenres.includes('현대판타지')) {
-        return '/src/assets/images/cover_shadow_hunter_1794815234734.jpg';
+        return `${base}src/assets/images/cover_shadow_hunter_1794815234734.jpg`;
       }
-      return '/src/assets/images/cover_game_regressor_1794815236378.jpg';
+      return `${base}src/assets/images/cover_game_regressor_1794815236378.jpg`;
     })();
 
     const parsedEpisodes = totalEpisodes.trim() ? Number(totalEpisodes) : undefined;
