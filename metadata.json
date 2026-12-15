@@ -1,0 +1,6 @@
+{
+  "name": "서사서재 (StoryArchive) - 웹소설 & 웹툰 취향 큐레이션",
+  "description": "웹소설과 웹툰의 주인공 성향, 장르, 클리셰, 사이다/피폐 지수를 분석하고 AI 맞춤 큐레이션으로 원하는 작품을 찾는 서사 아카이브",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
